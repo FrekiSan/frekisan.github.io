@@ -14,7 +14,7 @@ const tracks = [
   "Asset/music/2_When_the_Stars_Whisper_Your_Name.mp3",
   "Asset/music/3_Moonlight_Rendezvous.mp3",
   "Asset/music/4_Whispered_Serenade.mp3",
-  "Asset/music/5_Moonlit_Memories.mp3.mp3",
+  "Asset/music/5_Moonlit_Memories.mp3",
   "Asset/music/6_Nostalgic_Serenade.mp3",
   "Asset/music/7_Moonlit_Serenade.mp3",
   "Asset/music/8_When_The_Saints_Go_Marching_In.mp3",
