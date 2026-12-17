@@ -1,0 +1,66 @@
+{
+  "updated_at": "2026-12-17T22:23:15Z",
+  "base_url": "https://frekisan.github.io/Projet_Final/jukebox_retro/Asset/music/",
+  "tracks": [
+    {
+      "title": "Amour sous la lune",
+      "file": "1_Amour_sous_la_lune.mp3",
+      "artist": "FrekiXSuno"
+    },
+    {
+      "title": "When the Stars Whisper Your Name",
+      "file": "2_When_the_Stars_Whisper_Your_Name.mp3",
+      "artist": "FrekiXSuno"
+    },
+        {
+      "title": "Moonlight Rendez-vous",
+      "file": "3_Moonlight_Rendezvous.mp3",
+      "artist": "FrekiXSuno"
+    },
+        {
+      "title": "Whispered Serenade",
+      "file": "4_Whispered_Serenade.mp3",
+      "artist": "FrekiXSuno"
+    },
+        {
+      "title": "Moonlit Memories",
+      "file": "5_Moonlit_Memories.mp3",
+      "artist": "FrekiXSuno"
+    },
+        {
+      "title": "Nostalgic Serenade",
+      "file": "6_Nostalgic_Serenade.mp3",
+      "artist": "FrekiXSuno"
+    },
+        {
+      "title": "Moonlit Serenade",
+      "file": "7_Moonlit_Serenade.mp3",
+      "artist": "FrekiXSuno"
+    },
+        {
+      "title": "When The Saints Go Marching In",
+      "file": "8_When_The_Saints_Go_Marching_In.mp3",
+      "artist": "The Ink Spots"
+    },
+        {
+      "title": "The Entertainer",
+      "file": "9_The_Entertainer.mp3",
+      "artist": "Scott Joplin"
+    },
+        {
+      "title": "St. Louis Blues",
+      "file": "10_St_Louis_Blues.mp3",
+      "artist": "Ella Fitzgerald; Chick Webb"
+    },
+        {
+      "title": "Baby Won't You Please Come Home",
+      "file": "11_Baby_wont_you_please_come_home.mp3",
+      "artist": "Miles Davis"
+    },
+        {
+      "title": "Glow Worm",
+      "file": "12_Glow_Worm.mp3",
+      "artist": "The Mills Brothers"
+    }
+  ]
+}

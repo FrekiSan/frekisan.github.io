@@ -1,0 +1,23 @@
+services:
+  web:
+    build: ./apache-php
+    ports:
+      - "8090:80"
+    volumes:
+      - ./public:/var/www/html
+      - ./includes:/var/www/includes
+      - ./api:/var/www/api
+    depends_on:
+      - db
+  db:
+    image: mysql:5.7
+    environment:
+      MYSQL_DATABASE: dedaleum
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_USER: dedale
+      MYSQL_PASSWORD: dedale
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+volumes:
+  db_data:
