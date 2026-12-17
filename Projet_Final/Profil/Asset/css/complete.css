@@ -28,7 +28,7 @@ a, a * {
     cursor:pointer;
 }
 
-.audio-player{
+/*.audio-player{
     display: flex;
     align-items: center;
     gap: 1rem;
@@ -95,7 +95,8 @@ a, a * {
     width: 0;
     background: #8D4FFF;
     transition: width 0.1s linear;
-}
+}*/
+
 /*je n'ai pas sticky le header et/ou le footer parce que je trouve de base que c'est plus embetant qu'autre chose*/
 /*Ico bug mieux vaux prevenir que guérir 
 @font-face {
